@@ -1,0 +1,32 @@
+
+# Multi-agent orchestration
+crewai
+
+# DeepSeek LLM integration
+openai
+
+# Backend API
+fastapi
+uvicorn[standard]
+pydantic
+
+# Frontend
+streamlit
+requests
+
+# MCP
+fastmcp
+
+# Environment configuration
+python-dotenv
+
+# Existing RAG and document processing
+pandas
+pypdf
+openpyxl
+
+# Gmail API OAuth 2.0
+google-api-python-client
+google-auth
+google-auth-httplib2
+google-auth-oauthlib
